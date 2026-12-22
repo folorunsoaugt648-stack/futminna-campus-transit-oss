@@ -1,0 +1,45 @@
+name: Bug Report
+description: Report a problem with the shuttle API or mobile client
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for spotting this! Fill in what you can so we can fix it faster.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Which part has the bug?
+      options:
+        - Backend API (Node.js / Express)
+        - Mobile Client (React / React Native)
+        - Docs / Setup
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe the bug.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      placeholder: |
+        1. Open the app or call endpoint...
+        2. Tap / send...
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true

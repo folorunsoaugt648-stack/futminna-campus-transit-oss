@@ -1,0 +1,39 @@
+name: Feature Request
+description: Suggest an improvement or new feature for campus transit
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Target component
+      options:
+        - Backend API (Node.js / Express)
+        - Mobile Client (React / React Native)
+        - Docs / Infrastructure
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the issue students or shuttle operators are facing.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed idea
+      description: How should this feature work?
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Extra context (optional)
+      description: Screenshots, route examples, or links.
+    validations:
+      required: false
